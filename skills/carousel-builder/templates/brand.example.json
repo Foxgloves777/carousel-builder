@@ -1,0 +1,30 @@
+{
+  "_comment": "Save this file as 'brand.json' in your project root to skip the brand setup on future carousels. All fields are optional — leave blanks as empty strings.",
+
+  "handle": "@yourhandle",
+  "seriesTag": "Your Series Name",
+
+  "fonts": {
+    "serif": "Playfair Display",
+    "sans": "Inter",
+    "_note": "Both must be available on Google Fonts. Defaults work for most use cases."
+  },
+
+  "footer": {
+    "orgName": "Your Organization",
+    "meeting": "Sundays @ 10AM",
+    "location": "City, ST",
+    "secondaryHandle": "@orghandle"
+  },
+
+  "defaultPalette": {
+    "_note": "Optional. If set, used as the default when the user doesn't specify. Leave null to ask each time.",
+    "primary": null,
+    "accent": null,
+    "neutral": null
+  },
+
+  "outputBaseDir": {
+    "_note": "Optional. If set, exports go to <outputBaseDir>/<carousel-name>/. If null, defaults to ./carousels/<carousel-name>/."
+  }
+}

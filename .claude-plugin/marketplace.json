@@ -1,0 +1,14 @@
+{
+  "name": "carousel-builder",
+  "owner": {
+    "name": "Foxgloves777",
+    "url": "https://github.com/Foxgloves777"
+  },
+  "plugins": [
+    {
+      "name": "carousel-builder",
+      "source": ".",
+      "description": "Generate beautiful Instagram carousels (1080x1350) from any topic or content"
+    }
+  ]
+}

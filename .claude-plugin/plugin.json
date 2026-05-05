@@ -1,0 +1,10 @@
+{
+  "name": "carousel-builder",
+  "version": "1.0.0",
+  "description": "Generate beautiful Instagram carousels (1080x1350) from any topic or content. Includes a 10-slide narrative system, brand-overridable color palettes, and a Puppeteer-based export pipeline.",
+  "author": "Foxgloves777",
+  "homepage": "https://github.com/Foxgloves777/carousel-builder",
+  "repository": "https://github.com/Foxgloves777/carousel-builder",
+  "license": "MIT",
+  "keywords": ["carousel", "instagram", "social-media", "content", "puppeteer", "design"]
+}
